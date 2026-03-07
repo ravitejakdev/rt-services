@@ -15,7 +15,7 @@ export async function POST(request: NextRequest) {
   try {
     const payload: AppointmentPayload = await request.json()
 
-    const webhookUrl = "https://rtai1.app.n8n.cloud/webhook/service-center-appointments"
+    const webhookUrl = "https://rtai1.app.n8n.cloud/webhook-test/service-center-appointments"
 
     console.log(" Sending appointment to webhook:", webhookUrl)
     console.log(" Payload:", JSON.stringify(payload, null, 2))
